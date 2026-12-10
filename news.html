@@ -1,0 +1,35 @@
+---
+title: News
+description: All news from Cristiana de Farias, newest first.
+---
+{%- assign by_year = site.data.news | group_by_exp: "item", "item.iso | slice: 0, 4" -%}
+<section class="page-head">
+    <div class="container prose">
+        <span class="eyebrow">Archive</span>
+        <h1>News</h1>
+    </div>
+</section>
+
+<section class="section section-flush">
+    <div class="container">
+        {%- for year in by_year %}
+        <div class="year-group">
+            <div class="section-head">
+                <h2>{{ year.name }}</h2>
+            </div>
+            <ul class="entries">
+                {%- for item in year.items %}
+                <li>
+                    <time class="entry-date" datetime="{{ item.iso }}">{{ item.date }}</time>
+                    <div>
+                        <h3>{{ item.title }}</h3>
+                        {{ item.text | markdownify }}
+                    </div>
+                </li>
+                {%- endfor %}
+            </ul>
+        </div>
+        {%- endfor %}
+        <p class="more-link"><a href="{{ '/' | relative_url }}">← Back to home</a></p>
+    </div>
+</section>

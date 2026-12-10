@@ -1,0 +1,37 @@
+{%- assign pub = include.pub -%}
+{%- assign ext = pub.media | split: "." | last -%}
+{%- capture tag_slugs %}{% for t in pub.tags %}{{ t | slugify }} {% endfor %}{% endcapture -%}
+<li class="pub reveal" data-tags="{{ tag_slugs | strip }}">
+    {%- if pub.media == nil %}
+    <div class="pub-media pub-media--empty tile" aria-hidden="true"></div>
+    {%- elsif ext == "mp4" %}
+    {%- assign poster = pub.media | replace: ".mp4", ".jpg" %}
+    <div class="pub-media pub-media--video">
+        <video src="{{ '/pics/research/' | append: pub.media | relative_url }}"
+            poster="{{ '/pics/research/' | append: poster | relative_url }}" autoplay muted loop playsinline
+            aria-hidden="true"></video>
+    </div>
+    {%- else %}
+    <div class="pub-media">
+        <img src="{{ '/pics/research/' | append: pub.media | relative_url }}" alt="" loading="lazy" decoding="async">
+    </div>
+    {%- endif %}
+    <div class="pub-body">
+        <h3>{{ pub.title }}</h3>
+        <p class="pub-authors">{{ pub.authors | replace: "C. de Farias", "<strong>C. de Farias</strong>" }}</p>
+        <p class="pub-venue">{{ pub.venue }}{% if pub.award %} <span class="pub-award">{{ pub.award }}</span>{% endif %}</p>
+        {%- if pub.tldr %}
+        <p class="pub-tldr">{{ pub.tldr }}</p>
+        {%- endif %}
+        {%- if pub.tags %}
+        <p class="pub-tags">{{ pub.tags | join: " · " }}</p>
+        {%- endif %}
+        {%- if pub.links %}
+        <div class="link-row pub-links">
+            {%- for link in pub.links %}
+            <a class="btn" href="{{ link.url }}">{{ link.name }}</a>
+            {%- endfor %}
+        </div>
+        {%- endif %}
+    </div>
+</li>

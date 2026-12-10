@@ -1,0 +1,14 @@
+# Profile links, shown under your name on the homepage.
+- name: Google Scholar
+  short: Scholar
+  url: https://scholar.google.com/citations?user=Hxz13i8AAAAJ
+  hero: true
+- name: GitHub
+  url: https://github.com/CrisMirands
+  hero: true
+- name: LinkedIn
+  url: https://de.linkedin.com/in/cristiana-miranda
+  hero: true
+- name: IAS profile
+  url: https://www.ias.informatik.tu-darmstadt.de/Team/CristianaMirandadeFarias
+  hero: true

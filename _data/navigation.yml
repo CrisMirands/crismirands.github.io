@@ -1,0 +1,18 @@
+# Top navigation. Items with a "section" scroll within the homepage.
+- title: Home
+  url: /
+  section: top
+- title: About
+  url: /#about
+  section: about
+- title: News
+  url: /#news
+  section: news
+- title: Experience
+  url: /#experience
+  section: experience
+- title: Research
+  url: /projects.html
+- title: Contact
+  url: /#contact
+  section: contact

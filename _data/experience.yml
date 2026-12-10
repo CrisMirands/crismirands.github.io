@@ -1,0 +1,35 @@
+# Research experience, newest first.
+#   years:  shown on the left, e.g. "2023 – now" or "2018 – 2023" (leave empty to hide)
+#   role:   bold line
+#   place:  where; "url" makes it a link (optional)
+#   note:   one short line about what you worked on (optional, Markdown allowed)
+
+- years: "2024 – now"
+  role: Postdoctoral Researcher
+  place: Intelligent Autonomous Systems (IAS) Lab, TU Darmstadt
+  url: https://www.ias.informatik.tu-darmstadt.de/
+  note: With Prof. Jan Peters. Robotic dexterity, active and uncertainty-aware perception, coupling vision and touch.
+
+- years: "2019 – 2024"
+  role: PhD
+  place: Extreme Robotics Lab, University of Birmingham
+  url: https://extremeroboticslab.org/
+  note: ""
+
+- years: "2018"
+  role: Visiting Master's Student
+  place: Biorobotics Laboratory (BioRob), EPFL
+  url: https://www.epfl.ch/labs/biorob/
+  note: Six-month research stay during my MSc, funded by the NCCR Robotics Master's Internship for Women.
+
+- years: "2017 – 2019"
+  role: MSc, Control and Automation Engineering
+  place: University of Brasília
+  url: https://www.unb.br/
+  note: ""
+
+- years: "2010 – 2016"
+  role: BSc, Control and Automation Engineering
+  place: University of Brasília
+  url: https://www.unb.br/
+  note: ""

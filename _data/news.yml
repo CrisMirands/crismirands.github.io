@@ -1,0 +1,55 @@
+# News, newest first. "date" is shown as written; "iso" is for machines (YYYY-MM).
+# "text" is Markdown, so links are written [like this](https://example.com).
+
+- date: Dec 2026
+  iso: 2026-12
+  title: Tactile MNIST at NeurIPS 2026 (spotlight)
+  text: >-
+    Our paper
+    [Tactile MNIST: Benchmarking Active Tactile Perception](https://neurips.cc/virtual/2026/poster/139796)
+    was accepted as a spotlight at NeurIPS 2026, where we presented it in December.
+
+- date: Dec 2026
+  iso: 2026-12
+  title: General Co-Chair of RSS Pioneers 2027
+  text: >-
+    After taking part as a Pioneer in 2026, I'm excited to serve as General Co-Chair
+    of RSS Pioneers 2027, together with [Ethan K. Gordon](https://ethankgordon.com/).
+
+- date: Sep 2026
+  iso: 2026-09
+  title: Talk at the RIG General Meeting
+  text: >-
+    I gave a talk at the
+    [Bridging Manipulation, Perception, and Learning](https://robotics-institute-germany.github.io/meetings/2026-fall/workshops/bridging_manipulation_perception_and_learning/)
+    workshop at the Robotics Institute Germany (RIG) General Meeting in Berlin.
+
+- date: May 2026
+  iso: 2026-05
+  title: RSS Pioneers 2026
+  text: >-
+    Excited to have been selected for the
+    [RSS Pioneers 2026](https://sites.google.com/view/rsspioneers2026) cohort.
+    Looking forward to the workshop in Sydney!
+
+- date: Jan 2026
+  iso: 2026-01
+  title: Workshop at ICRA 2026
+  text: >-
+    We are organising the
+    [Act to Sense to Act Better](https://active-perception-workshop.github.io/)
+    workshop on active perception for manipulation at ICRA 2026.
+
+- date: Jan 2026
+  iso: 2026-01
+  title: APPLE accepted at ICLR 2026
+  text: >-
+    Our paper
+    [APPLE: Toward General Active Perception via Reinforcement Learning](https://timschneider42.github.io/apple/)
+    has been accepted at ICLR 2026.
+
+- date: Jan 2026
+  iso: 2026-01
+  title: Three papers at ICRA 2026
+  text: >-
+    Three papers accepted at ICRA this year. Looking forward to Vienna!

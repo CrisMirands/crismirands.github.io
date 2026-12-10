@@ -1,0 +1,53 @@
+# Site settings. GitHub Pages builds this site with Jekyll automatically on every push.
+title: Cristiana de Farias
+tagline: Robotic Dexterity & Active Perception
+description: >-
+  Cristiana de Farias is a Postdoctoral Researcher at the IAS Lab, TU Darmstadt,
+  working on robotic dexterity, manipulation and active visuo-tactile perception.
+url: https://crismirands.github.io
+baseurl: ""
+lang: en
+author: Cristiana de Farias
+# Email is split in two and assembled in the browser by script.js,
+# so the full address never appears in the page source (keeps simple spam bots away).
+email_user: cristiana.farias
+email_domain: tu-darmstadt.de
+
+# How many news items the homepage shows; the rest are on /news.html
+news_on_homepage: 5
+
+# Research topics, in this order. Each is a filter button on the Research page ("tag")
+# and a link in the Interests list on the homepage ("label").
+publication_tags:
+  - tag: active perception
+    label: Active perception
+  - tag: tactile
+    label: Visuo-tactile sensing
+  - tag: contact-rich
+    label: Contact-rich manipulation
+  - tag: grasping
+    label: Grasping
+  - tag: uncertainty-aware
+    label: Uncertainty-aware methods
+  - tag: real2sim2real
+    label: Real2Sim2Real
+  - tag: geometry
+    label: Geometric methods
+  - tag: control
+    label: Control
+
+plugins:
+  - jekyll-seo-tag
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
+      image: /profile_pic.jpeg
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor

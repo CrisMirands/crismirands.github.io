@@ -1,181 +1,159 @@
-<!DOCTYPE html>
-<html lang="en">
-
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Cristiana de Farias | Robotic Dexterity & Active Perception</title>
-    <meta name="description"
-        content="Personal academic website of Cristiana de Farias, Postdoctoral Researcher at TU Darmstadt. Specializing in Robotic Grasping, Manipulation, and Active Perception.">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;600;700&display=swap"
-        rel="stylesheet">
-    <link rel="stylesheet" href="style.css">
-</head>
-
-<body>
-    <header>
-        <nav class="container">
-            <div class="logo">Cristiana de Farias</div>
-            <ul class="nav-links">
-                <li><a href="index.html">Home</a></li>
-                <li><a href="index.html#about">About</a></li>
-                <li><a href="index.html#news">News</a></li>
-                <li><a href="projects.html">Projects</a></li>
-                <li><a href="index.html#contact">Contact</a></li>
-            </ul>
-            <div class="menu-toggle" id="mobile-menu">
-                <span class="bar"></span>
-                <span class="bar"></span>
-                <span class="bar"></span>
+---
+---
+<!-- Hero -->
+<section id="top" class="hero">
+    <div class="container hero-grid">
+        <div>
+            <span class="eyebrow">Postdoctoral Researcher</span>
+            <h1>Cristiana <em>de&nbsp;Farias</em></h1>
+            <p class="affiliation">
+                <a href="https://www.ias.informatik.tu-darmstadt.de/">Intelligent Autonomous Systems Lab</a>
+                · TU&nbsp;Darmstadt
+            </p>
+            <p class="lede">
+                I work on <strong>robotic dexterity</strong>: giving robots the human-like competence to
+                interact with our messy, contact-rich world.
+            </p>
+            <div class="link-row">
+                <a class="btn primary" href="#contact" data-email-user="{{ site.email_user }}" data-email-domain="{{ site.email_domain }}">Email me</a>
+                {%- for link in site.data.links %}{% if link.hero %}
+                <a class="btn" href="{{ link.url }}">{{ link.name }}</a>
+                {%- endif %}{% endfor %}
             </div>
-        </nav>
-    </header>
-
-    <main>
-        <section id="about" class="section hero" style="padding-top: 120px;">
-            <div class="container" style="position: relative;">
-                <div class="hero-shape" style="top: -50px; left: -100px; opacity: 0.1; width: 300px; height: 300px;">
-                </div>
-
-                <div class="intro-header" style="text-align: center; margin-bottom: 3rem;">
-                    <span class="badge"
-                        style="color: var(--primary); font-weight: 600; text-transform: uppercase; letter-spacing: 0.1em; display: block; margin-bottom: 0.5rem;">Postdoctoral
-                        Researcher</span>
-                    <h1 style="font-size: 3.5rem; margin-bottom: 0.5rem;">Cristiana de Farias</h1>
-                    <p class="affiliation" style="font-size: 1.2rem; color: var(--text-muted);">Intelligent Autonomous
-                        Systems (IAS) Lab | TU Darmstadt</p>
-                </div>
-                <div class="about-grid">
-                    <div class="about-text">
-                        <p>
-                            🤖 I am a Postdoctoral Researcher at the <strong>Intelligent Autonomous Systems
-                                (IAS)</strong> Lab at TU Darmstadt,
-                            working with Prof. Jan Peters. My main research focus is on
-                            <strong>robotic dexterity</strong> and how to endow robots with human-like competence to
-                            interact with our messy and contact-rich world.
-                        </p>
-                        <p>
-                            🦾 My research addresses <strong>robotic dexterity</strong> through
-                            <strong>perception and sensing for manipulation</strong>, focusing on
-                            <strong>active</strong> and <strong>uncertainty-aware</strong> approaches, together with
-                            <strong>representation learning</strong> and <strong>control</strong>.
-                            I explore how <strong>vision and touch</strong> can be tightly coupled to support
-                            efficient exploration, precise manipulation, and robust skill acquisition in
-                            complex, unstructured environments.
-                        </p>
-
-                        <p>
-                            🎓 Before joining IAS, I completed my PhD at the <strong>University of Birmingham</strong>
-                            (Extreme Robotics Lab) and earned my MSc and BSc in Control and Automation Engineering from
-                            the
-                            <strong>University of Brasília</strong>. My background combines geometric and physical
-                            modeling with modern
-                            robot learning, grounding dexterous behavior in strong physical understanding.
-                        </p>
-
-                    </div>
-                </div>
-
-                <!-- Robot Photo Gallery -->
-                <div class="about-gallery">
-                    <div class="gallery-item">
-                        <img src="pics/handover.png" alt="Robot Handover Task">
-                    </div>
-                    <div class="gallery-item">
-                        <img src="pics/photo_imitation.png" alt="Robot Imitation Learning">
-                    </div>
-                    <div class="gallery-item">
-                        <img src="pics/IMG_4405.jpg" alt="Cristiana with Robot">
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section id="news" class="section bg-light">
-            <div class="container" style="position: relative;">
-                <div class="hero-shape"
-                    style="bottom: -50px; right: -100px; opacity: 0.1; width: 400px; height: 400px;"></div>
-                <h2 class="section-title">Latest News</h2>
-                <div class="news-list">
-                    <div class="news-item">
-                        <span class="news-date">May 2026</span>
-                        <div class="news-content">
-                            <p><strong>RSS Pioneers:</strong> I am excited to have been selected to the <a
-                                    href="https://sites.google.com/view/rsspioneers2026" target="_blank">RSS Pioneers 2026</a>
-                                cohort! Looking forward to the workshop in Sydney.</p>
-                        </div>
-                    </div>
-                    <div class="news-item">
-                        <span class="news-date">Jan 2026</span>
-                        <div class="news-content">
-                            <p><strong>Active Perception for Manipulation Workshop</strong> We are organising the <a
-                                    href="https://active-perception-workshop.github.io/">Act to Sense to Act
-                                    Better</a> workshop at
-                                <strong>ICRA 2026</strong>!.
-                            </p>
-                        </div>
-                    </div>
-                    <div class="news-item">
-                        <span class="news-date">Jan 2026</span>
-                        <div class="news-content">
-                            <p><strong>Recent Publication:</strong> Our paper <a
-                                    href="https://timschneider42.github.io/apple/">APPLE: Toward General Active
-                                    Perception Via Reinforcement Learning</a> has been accepted for publication at ICLR
-                                2026!</p>
-                        </div>
-                    </div>
-                    <div class="news-item">
-                        <span class="news-date">Jan 2026</span>
-                        <div class="news-content">
-                            <p><strong>ICRA News</strong> Three papers accepted in ICRA this year! Looking forward to
-                                Vienna.</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section id="contact" class="section">
-            <div class="container">
-                <h2 class="section-title">Get In Touch</h2>
-                <div class="contact-wrapper">
-                    <div class="contact-info">
-                        <div class="contact-item">
-                            <span class="icon">📧</span>
-                            <div>
-                                <p class="label">Email</p>
-                                <a href="mailto:cristiana.farias@tu-darmstadt.de">cristiana.farias@tu-darmstadt.de</a>
-                            </div>
-                        </div>
-                        <div class="social-links">
-                            <a href="https://github.com/CrisMirands" target="_blank" class="social-icon"
-                                title="GitHub">💻 GitHub</a>
-                            <a href="https://scholar.google.com/citations?user=Hxz13i8AAAAJ" target="_blank"
-                                class="social-icon" title="Google Scholar">🎓 Scholar</a>
-                            <a href="https://de.linkedin.com/in/cristiana-miranda" target="_blank" class="social-icon"
-                                title="LinkedIn">🔗 LinkedIn</a>
-                            <a href="https://www.ias.informatik.tu-darmstadt.de/Team/CristianaMirandadeFarias"
-                                target="_blank" class="social-icon" title="IAS Profile">🏫 IAS Profile</a>
-                        </div>
-                        <p class="student-note">🚀 I am always looking for motivated
-                            people interested in robotic dexterity and active perception. Feel free to reach
-                            out via email if you want to collaborate!</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-    </main>
-
-    <footer>
-        <div class="container">
-            <p>&copy; 2026 Cristiana de Farias.</p>
         </div>
-    </footer>
+        <div class="portrait">
+            <img src="{{ '/profile_pic.jpeg' | relative_url }}" alt="Portrait of Cristiana de Farias" width="550"
+                height="550">
+        </div>
+    </div>
+</section>
 
-    <script src="script.js"></script>
-</body>
+<!-- About -->
+<section id="about" class="section">
+    <div class="container">
+        <div class="section-head reveal">
+            <h2>About</h2>
+        </div>
+        <div class="about-grid">
+            <div class="prose reveal">
+                <p>
+                    I am a Postdoctoral Researcher at the <strong>Intelligent Autonomous Systems (IAS)</strong>
+                    Lab at TU Darmstadt, working with Prof. Jan Peters. My research focus is
+                    <strong>robotic dexterity</strong> and how to endow robots with human-like competence to
+                    interact with our messy and contact-rich world.
+                </p>
+                <p>
+                    I approach dexterity through <strong>perception and sensing for manipulation</strong>,
+                    focusing on <strong>active</strong> and <strong>uncertainty-aware</strong> methods, together
+                    with <strong>representation learning</strong> and <strong>control</strong>. I explore how
+                    <strong>vision and touch</strong> can be tightly coupled to support efficient exploration,
+                    precise manipulation, and robust skill acquisition in complex, unstructured environments.
+                </p>
+                <p>
+                    My background combines geometric and physical modelling with modern robot learning,
+                    grounding dexterous behaviour in a strong physical understanding.
+                </p>
+            </div>
 
-</html>
+            <aside class="reveal">
+                <h3 class="aside-title">Interests</h3>
+                <ul class="tags">
+                    {%- for t in site.publication_tags %}
+                    <li><a href="{{ '/projects.html' | relative_url }}#{{ t.tag | slugify }}">{{ t.label }}</a></li>
+                    {%- endfor %}
+                </ul>
+            </aside>
+        </div>
+
+        <div class="gallery reveal">
+            <figure>
+                <img src="{{ '/pics/handover.png' | relative_url }}" alt="Robot performing a handover task"
+                    width="3699" height="3371" loading="lazy" decoding="async">
+            </figure>
+            <figure>
+                <img src="{{ '/pics/photo_imitation.png' | relative_url }}" alt="Robot learning by imitation"
+                    width="1184" height="1079" loading="lazy" decoding="async">
+            </figure>
+            <figure>
+                <img src="{{ '/pics/IMG_4405.jpg' | relative_url }}" alt="Cristiana with a small humanoid robot"
+                    width="700" height="574" loading="lazy" decoding="async">
+            </figure>
+        </div>
+    </div>
+</section>
+
+<!-- News: edit _data/news.yml -->
+<section id="news" class="section">
+    <div class="container">
+        <div class="section-head reveal">
+            <h2>News</h2>
+        </div>
+        <ul class="entries">
+            {%- for item in site.data.news limit: site.news_on_homepage %}
+            <li class="reveal">
+                <time class="entry-date" datetime="{{ item.iso }}">{{ item.date }}</time>
+                <div>
+                    <h3>{{ item.title }}</h3>
+                    {{ item.text | markdownify }}
+                </div>
+            </li>
+            {%- endfor %}
+        </ul>
+        {%- if site.data.news.size > site.news_on_homepage %}
+        <p class="more-link"><a href="{{ '/news.html' | relative_url }}">All news →</a></p>
+        {%- endif %}
+    </div>
+</section>
+
+<!-- Experience: edit _data/experience.yml -->
+<section id="experience" class="section">
+    <div class="container">
+        <div class="section-head reveal">
+            <h2>Experience</h2>
+        </div>
+        <ul class="timeline">
+            {%- for item in site.data.experience %}
+            <li class="reveal{% if item.years contains 'now' %} current{% endif %}">
+                <span class="entry-date">{{ item.years }}</span>
+                <div class="entry-body">
+                    <h3>{{ item.role }}</h3>
+                    <p class="entry-place">{% if item.url %}<a href="{{ item.url }}">{{ item.place }}</a>{% else %}{{ item.place }}{% endif %}</p>
+                    {%- if item.note and item.note != "" %}
+                    {{ item.note | markdownify }}
+                    {%- endif %}
+                </div>
+            </li>
+            {%- endfor %}
+        </ul>
+    </div>
+</section>
+
+<!-- Service: edit _data/service.yml -->
+<section id="service" class="section">
+    <div class="container">
+        <div class="section-head reveal">
+            <h2>Service</h2>
+        </div>
+        <ul class="service reveal">
+            {%- for item in site.data.service %}
+            <li><strong>{{ item.role }}</strong> <span>{{ item.what | markdownify | remove: '<p>' | remove: '</p>' | strip }}</span></li>
+            {%- endfor %}
+        </ul>
+    </div>
+</section>
+
+<!-- Contact -->
+<section id="contact" class="section">
+    <div class="container">
+        <div class="section-head reveal">
+            <h2>Get in touch</h2>
+        </div>
+        <div class="callout prose reveal">
+            <h3>Students &amp; collaborators</h3>
+            <p>I'm always looking for motivated people interested in robotic dexterity and active
+                perception. If you'd like to work together,
+                <a href="#contact" data-email-user="{{ site.email_user }}" data-email-domain="{{ site.email_domain }}">drop me an email</a>.</p>
+            <noscript><p>Email: {{ site.email_user }} [at] {{ site.email_domain }}</p></noscript>
+        </div>
+    </div>
+</section>

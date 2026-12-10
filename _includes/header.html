@@ -1,0 +1,19 @@
+{%- assign is_home = false -%}
+{%- if page.url == "/" or page.url == "/index.html" -%}{%- assign is_home = true -%}{%- endif -%}
+<header class="site-header">
+    <nav class="nav container" aria-label="Main">
+        <a class="brand" href="{{ '/' | relative_url }}"><span class="brand-mark tile" aria-hidden="true"></span>{{ site.title }}</a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Menu">
+            <span></span><span></span><span></span>
+        </button>
+        <ul class="nav-links" id="nav-links">
+            {%- for item in site.data.navigation %}
+            {%- if is_home and item.section %}
+            <li><a href="#{{ item.section }}" data-section="{{ item.section }}">{{ item.title }}</a></li>
+            {%- else %}
+            <li><a href="{{ item.url | relative_url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.title }}</a></li>
+            {%- endif %}
+            {%- endfor %}
+        </ul>
+    </nav>
+</header>

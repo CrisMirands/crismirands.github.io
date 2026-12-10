@@ -1,0 +1,232 @@
+# Publications, shown on the Research page (projects.html), newest first.
+#
+#   title:    paper title
+#   authors:  as written; "C. de Farias" is highlighted automatically
+#   tldr:     optional one-sentence summary shown under the venue
+#   venue:    short venue name, e.g. "ICRA 2026"; use "arXiv preprint" for preprints
+#   year:     used to group the list; preprints go under "Preprints"
+#   preprint: true for papers not yet published at a venue
+#   tags:     topics for the filter buttons; use the names listed under
+#             publication_tags in _config.yml, e.g. [tactile, active perception]
+#   award:    optional label, e.g. "Spotlight"
+#   media:    optional thumbnail in pics/research/: an image (.webp/.jpg/.png)
+#             or a short silent clip (.mp4, plays like a GIF; put a .jpg with the
+#             same name next to it as the poster frame)
+#   links:    buttons; common names: Paper, PDF, Project, Code, Video
+
+- title: "Belief-Based Geometric Policy Composition for Shared Autonomy"
+  authors: K. Pompetzki, C. de Farias, J. Carvalho, Y. Zhu, Y. Hasegawa, G. Chalvatzaki, J. Peters
+  tldr: "Shared autonomy that infers where the operator is heading and blends their input with robot assistance by confidence, so the operator can always take over."
+  venue: arXiv preprint
+  year: 2026
+  tags: [geometry, uncertainty-aware]
+  preprint: true
+  media: bagel.mp4
+  links:
+    - name: PDF
+      url: https://arxiv.org/pdf/2612.07790
+    - name: Project
+      url: https://bagel-robotics.github.io/
+
+- title: "It Takes Two to Tangram: Multi-Agent Object Centric Reinforcement Learning for Assembly"
+  authors: P. Knaußt, K. Pompetzki, N. Bohlinger, N. Funk, C. de Farias, R. Findeisen, J. Peters
+  tldr: "Each assembly piece is an agent: a graph-based multi-agent RL policy slides and rotates Tangram pieces into place, and transfers to a real robot."
+  venue: arXiv preprint
+  year: 2026
+  tags: [contact-rich]
+  preprint: true
+  media: tangram.mp4
+  links:
+    - name: PDF
+      url: https://arxiv.org/pdf/2611.08814
+    - name: Project
+      url: https://tangrambench.org/
+
+- title: "Residual Compliant Policy: Learning Compliant Policies from Few Demonstrations"
+  authors: C. Jiang, Y. Cai, S. Li, W. Sun, J. Carvalho, K. Daniilidis, O. Arenz, C. de Farias, J. Peters
+  tldr: "Contact-rich skills from just 7 demonstrations, by making compliance explicit: digital-twin teleoperation, simulation-based retargeting and a residual RL policy on an admittance controller."
+  venue: arXiv preprint
+  year: 2026
+  tags: [contact-rich, real2sim2real, control]
+  preprint: true
+  media: rcp.mp4
+  links:
+    - name: PDF
+      url: https://arxiv.org/pdf/2610.14035
+    - name: Project
+      url: https://residual-compliant-policy.github.io/
+
+- title: "Tactile MNIST: Benchmarking Active Tactile Perception"
+  authors: T. Schneider, G. Duret, C. de Farias, R. Calandra, L. Chen, J. Peters
+  tldr: "An open-source benchmark and dataset for active tactile perception (classification, localisation, pose and volume estimation), with over 150k real tactile samples."
+  venue: NeurIPS 2026, Evaluations & Datasets Track
+  year: 2026
+  tags: [tactile, active perception]
+  award: Spotlight
+  media: tactile-mnist.webp
+  links:
+    - name: Paper
+      url: https://neurips.cc/virtual/2026/poster/139796
+    - name: PDF
+      url: https://arxiv.org/pdf/2506.06361
+    - name: Project
+      url: https://timschneider42.github.io/tactile-mnist/
+    - name: Code
+      url: https://github.com/TimSchneider42/tactile-mnist
+
+- title: "APPLE: Toward General Active Perception via Reinforcement Learning"
+  authors: T. Schneider, C. de Farias, R. Calandra, L. Chen, J. Peters
+  tldr: "A single reinforcement learning framework that learns both where to sense and what it perceives, across many active perception tasks rather than one."
+  venue: ICLR 2026
+  year: 2026
+  tags: [active perception, tactile]
+  media: apple.webp
+  links:
+    - name: PDF
+      url: https://arxiv.org/pdf/2505.06182
+    - name: Project
+      url: https://timschneider42.github.io/apple/
+
+- title: "GaussTwin: Unified Simulation and Correction with Gaussian Splatting for Robotic Digital Twins"
+  authors: Y. Cai, P. Jansonnie, C. de Farias, O. Arenz, J. Peters
+  tldr: "A real-time digital twin that couples physics simulation with Gaussian splatting, correcting the simulation from camera images so it stays in sync with the real scene."
+  venue: ICRA 2026
+  year: 2026
+  tags: [real2sim2real, geometry]
+  media: gausstwin.webp
+  links:
+    - name: Paper
+      url: https://doi.org/10.1109/ICRA57385.2026.11696587
+    - name: PDF
+      url: https://arxiv.org/pdf/2603.05108
+
+- title: "Tactile-Conditioned Diffusion Policy for Force-Aware Robotic Manipulation"
+  authors: E. Helmut, N. Funk, T. Schneider, C. de Farias, J. Peters
+  tldr: "A diffusion policy that uses GelSight touch to predict grip force as well as pose, learned from handheld demonstrations, for tasks that need the right amount of force."
+  venue: ICRA 2026
+  year: 2026
+  tags: [tactile, contact-rich]
+  media: farm.mp4
+  links:
+    - name: Paper
+      url: https://doi.org/10.1109/ICRA57385.2026.11695850
+    - name: PDF
+      url: https://arxiv.org/pdf/2510.13324
+    - name: Project
+      url: https://tactile-farm.github.io/
+
+- title: "GIFT: Geometry-Induced Functional Transfer for Category-level Object Manipulation"
+  authors: C. de Farias, L. Figueredo, R. Laha, M. Adjigble, B. Tamadazte, R. Stolkin, S. Haddadin, N. Marturi
+  tldr: "Transfers a manipulation skill from one human demonstration to new objects of the same category, using functional maps between shapes and no extra training."
+  venue: ICRA 2026
+  year: 2026
+  tags: [geometry, grasping]
+  media: gift.mp4
+  links:
+    - name: Paper
+      url: https://doi.org/10.1109/ICRA57385.2026.11696491
+    - name: PDF
+      url: https://arxiv.org/pdf/2503.15371
+    - name: Video
+      url: https://www.youtube.com/watch?v=xN9oIOJRnHo
+
+- title: "Task-Informed Grasping of Partially Observed Objects"
+  authors: C. de Farias, B. Tamadazte, M. Adjigble, R. Stolkin, N. Marturi
+  tldr: "Grasps a partially seen object for a specific task by transferring grasps from a known model of the same category, combining GPIS shape reconstruction, functional maps and shape uncertainty."
+  venue: IEEE Robotics and Automation Letters (RA-L)
+  year: 2024
+  tags: [grasping, geometry, uncertainty-aware]
+  media: task-informed.webp
+  links:
+    - name: Paper
+      url: https://doi.org/10.1109/LRA.2024.3445633
+
+- title: "3D Spectral Domain Registration-Based Visual Servoing"
+  authors: M. Adjigble, B. Tamadazte, C. de Farias, R. Stolkin, N. Marturi
+  tldr: "Visual servoing directly on 3D point clouds, aligning them in the frequency domain; robust to noise, occlusion and partial views."
+  venue: ICRA 2023
+  year: 2023
+  tags: [control, geometry]
+  media: spectral-vs.webp
+  links:
+    - name: Paper
+      url: https://doi.org/10.1109/ICRA48891.2023.10160430
+    - name: PDF
+      url: https://arxiv.org/pdf/2303.15857
+
+- title: "Grasp Transfer for Deformable Objects by Functional Map Correspondence"
+  authors: C. de Farias, B. Tamadazte, R. Stolkin, N. Marturi
+  tldr: "Learning-free grasping of deformed objects: grasps planned on one shape are mapped onto its deformed versions with functional map correspondences."
+  venue: ICRA 2022
+  year: 2022
+  tags: [grasping, geometry]
+  media: grasp-transfer.mp4
+  links:
+    - name: PDF
+      url: https://arxiv.org/pdf/2203.00776
+    - name: Video
+      url: https://www.youtube.com/watch?v=nwoC8UQnUTk
+
+- title: "SpectGRASP: Robotic Grasping by Spectral Correlation"
+  authors: M. Adjigble, C. de Farias, R. Stolkin, N. Marturi
+  tldr: "Model-free grasping of unknown objects by correlating gripper and object surface normals on the sphere, checking all finger rotations at once."
+  venue: IROS 2021
+  year: 2021
+  tags: [grasping, geometry]
+  media: spectgrasp.mp4
+  links:
+    - name: Paper
+      url: https://doi.org/10.1109/IROS51168.2021.9636235
+    - name: PDF
+      url: https://arxiv.org/pdf/2107.12492
+    - name: Video
+      url: https://www.youtube.com/watch?v=Pev2fwVbJi0
+
+- title: "Dual Quaternion-Based Visual Servoing for Grasping Moving Objects"
+  authors: C. de Farias, M. Adjigble, B. Tamadazte, R. Stolkin, N. Marturi
+  tldr: "Dual quaternion visual servoing that tracks and grasps moving objects, re-ranking grasps on the fly while avoiding joint limits."
+  venue: CASE 2021
+  year: 2021
+  tags: [control, grasping]
+  media: dq-servoing.webp
+  links:
+    - name: Paper
+      url: https://doi.org/10.1109/CASE49439.2021.9551631
+    - name: PDF
+      url: https://arxiv.org/pdf/2107.08149
+
+- title: "Simultaneous Tactile Exploration and Grasp Refinement for Unknown Objects"
+  authors: C. de Farias, N. Marturi, R. Stolkin, Y. Bekiroglu
+  tldr: "Each grasp attempt doubles as tactile exploration of the object's unseen side, refining a probabilistic shape model (GPIS) and with it the next grasp."
+  venue: IEEE Robotics and Automation Letters (RA-L)
+  year: 2021
+  tags: [tactile, active perception, grasping, uncertainty-aware]
+  media: tactile-exploration.mp4
+  links:
+    - name: Paper
+      url: https://doi.org/10.1109/LRA.2021.3063074
+    - name: PDF
+      url: https://arxiv.org/pdf/2103.00655
+    - name: Video
+      url: https://www.youtube.com/watch?v=w6k6SiVaKOQ
+
+- title: "Performance Study on dqRNEA: A Novel Dual Quaternion Based Recursive Newton-Euler Inverse Dynamics Algorithm"
+  authors: C. de Farias, L. F. da Cruz Figueredo, J. Ishihara
+  tldr: "A study of the computational cost of dqRNEA, a dual quaternion version of the recursive Newton-Euler inverse dynamics algorithm."
+  venue: IEEE International Conference on Robotic Computing (IRC)
+  year: 2019
+  tags: [control]
+  links:
+    - name: Paper
+      url: https://doi.org/10.1109/IRC.2019.00022
+
+- title: "Design of Singularity-Robust and Task-Priority Primitive Controllers for Cooperative Manipulation Using Dual Quaternion Representation"
+  authors: C. de Farias, Y. G. Rocha, L. Figueredo, M. Bernardes
+  tldr: "Dual quaternion controllers for cooperative two-arm manipulation that stay robust near singularities and respect task priorities."
+  venue: IEEE Conference on Control Technology and Applications (CCTA)
+  year: 2017
+  tags: [control]
+  media: nao-cooperative.webp
+  links:
+    - name: Paper
+      url: https://doi.org/10.1109/CCTA.2017.8062550

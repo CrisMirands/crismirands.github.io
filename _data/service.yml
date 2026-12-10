@@ -1,0 +1,18 @@
+# Academic service, shown as a short list near the bottom of the homepage.
+#   role:  bold part
+#   what:  the venue or event (Markdown allowed, e.g. a link)
+
+- role: General Co-Chair
+  what: "RSS Pioneers 2027 (with [Ethan K. Gordon](https://ethankgordon.com/))"
+
+- role: Associate Editor
+  what: ICRA 2027
+
+- role: Associate Editor
+  what: IROS 2025, 2026
+
+- role: Workshop Organiser
+  what: "[Act to Sense to Act Better](https://active-perception-workshop.github.io/), ICRA 2026"
+
+- role: Organiser
+  what: "[International Workshop on Intelligent Autonomous Learning Systems (IWIALS) 2025](https://www.ias.informatik.tu-darmstadt.de/Workshops/IWIALS2025), Kleinwalsertal"
